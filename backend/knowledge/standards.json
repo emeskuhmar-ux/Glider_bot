@@ -1,0 +1,25 @@
+{
+  "drag": {
+    "ITTC-1957": {
+      "formula": "Cf = 0.075 / (log10(Re) - 2)^2",
+      "validity": "smooth, high Re",
+      "source": "ITTC 1957 Proceedings"
+    },
+    "form_factor_hoerner": {
+      "formula": "1+k = 1 + 1.5*(D/L)^(3/2)",
+      "source": "Hoerner, Fluid Dynamic Drag, 1965"
+    },
+    "roughness_schultz": {
+      "method": "equivalent sand-grain roughness ks",
+      "biofilm_ks_micron": 100,
+      "source": "Schultz, 2007, Biofouling"
+    }
+  },
+  "structural": {
+    "pressure_hull": {
+      "formula": "t = P*D/(2*sigma_y)",
+      "safety_factor": 2.0,
+      "source": "DNV-ST-AUV"
+    }
+  }
+}
